@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T16:00:35.820989+00:00",
-  "lastUpdateHuman": "2026-12-28 06:00 PM بتوقيت القاهرة",
+  "updatedAt": "2026-12-29T00:53:04.060367+00:00",
+  "lastUpdateHuman": "2026-12-29 02:53 AM بتوقيت القاهرة",
   "provider": "نظام أسعار الصرف والذهب الهجين متعدد المصادر (Banque Misr + Global FX + XAU Spot)",
   "currencies": {
     "USD": {
@@ -78,6 +78,6 @@
       "chg": "0%",
       "source": "مركز المعلومات IDSC / الصاغة"
     },
-    "goldOunceUSD": 3596.69
+    "goldOunceUSD": 3604.98
   }
 }
